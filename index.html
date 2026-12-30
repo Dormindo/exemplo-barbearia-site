@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site demonstrativo fictício de barbearia, criado apenas como exemplo de portfólio.">
+  <title>Navalha &amp; Estilo — Barbearia (Projeto Demonstrativo)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <p class="demo-banner" role="note">
+    ⚠️ Projeto demonstrativo e fictício — nomes, preços e horários são apenas exemplos.
+  </p>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Navalha e Estilo — voltar ao início">
+        <svg class="brand-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <circle cx="14" cy="34" r="7" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="14" cy="14" r="7" fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="M19 29 L42 8 M19 19 L42 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span>Navalha <span aria-hidden="true">&amp;</span> Estilo</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav id="menu" class="site-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#horarios">Horários</a></li>
+          <li><a href="#equipe">Equipe</a></li>
+          <li><a href="#agendamento" class="nav-cta">Agendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Hero -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Barbearia fictícia de exemplo</p>
+          <h1 id="hero-titulo">Corte na régua,<br>barba no capricho.</h1>
+          <p class="hero-text">
+            Um site de exemplo para mostrar como uma barbearia real poderia apresentar
+            serviços, horários e agendamento online de forma simples e rápida.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#agendamento">Agendar horário</a>
+            <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+          </div>
+          <ul class="hero-highlights">
+            <li>✂️ Atendimento com hora marcada</li>
+            <li>🪒 Toalha quente e navalha</li>
+            <li>⭐ Avaliação fictícia: 5,0</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 320 320" role="presentation" focusable="false">
+            <defs>
+              <linearGradient id="pole" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f5b942"/>
+                <stop offset="1" stop-color="#c97b1e"/>
+              </linearGradient>
+            </defs>
+            <circle cx="160" cy="160" r="140" fill="#1d1a16"/>
+            <circle cx="160" cy="160" r="140" fill="none" stroke="#f5b942" stroke-width="3" stroke-dasharray="6 10"/>
+            <!-- Poste de barbeiro estilizado -->
+            <rect x="132" y="52" width="56" height="216" rx="28" fill="#f4ead8"/>
+            <path d="M132 92 L188 64 L188 100 L132 128 Z" fill="url(#pole)"/>
+            <path d="M132 152 L188 124 L188 160 L132 188 Z" fill="#2b2620"/>
+            <path d="M132 212 L188 184 L188 220 L132 248 Z" fill="url(#pole)"/>
+            <rect x="122" y="38" width="76" height="18" rx="9" fill="#f5b942"/>
+            <rect x="122" y="264" width="76" height="18" rx="9" fill="#f5b942"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="section" id="servicos" aria-labelledby="servicos-titulo">
+      <div class="container">
+        <p class="eyebrow">Serviços</p>
+        <h2 id="servicos-titulo">O que fazemos <span class="muted">(preços fictícios)</span></h2>
+
+        <ul class="cards">
+          <li class="card">
+            <span class="card-icon" aria-hidden="true">✂️</span>
+            <h3>Corte clássico</h3>
+            <p>Tesoura ou máquina, finalização com pomada.</p>
+            <p class="card-meta"><span>⏱ 40 min</span> <strong>R$ 45</strong></p>
+          </li>
+          <li class="card">
+            <span class="card-icon" aria-hidden="true">💈</span>
+            <h3>Degradê / fade</h3>
+            <p>Transição suave, do zero ao topo texturizado.</p>
+            <p class="card-meta"><span>⏱ 50 min</span> <strong>R$ 55</strong></p>
+          </li>
+          <li class="card">
+            <span class="card-icon" aria-hidden="true">🪒</span>
+            <h3>Barba com navalha</h3>
+            <p>Toalha quente, óleo pré-barba e acabamento na navalha.</p>
+            <p class="card-meta"><span>⏱ 35 min</span> <strong>R$ 40</strong></p>
+          </li>
+          <li class="card card-featured">
+            <span class="card-badge">Mais pedido</span>
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <h3>Combo corte + barba</h3>
+            <p>O ritual completo: corte, barba e massagem capilar.</p>
+            <p class="card-meta"><span>⏱ 1h 20min</span> <strong>R$ 80</strong></p>
+          </li>
+          <li class="card">
+            <span class="card-icon" aria-hidden="true">🧒</span>
+            <h3>Corte infantil</h3>
+            <p>Paciência e cuidado para os pequenos (até 12 anos).</p>
+            <p class="card-meta"><span>⏱ 30 min</span> <strong>R$ 35</strong></p>
+          </li>
+          <li class="card">
+            <span class="card-icon" aria-hidden="true">🎨</span>
+            <h3>Pigmentação</h3>
+            <p>Disfarce de falhas e realce do contorno.</p>
+            <p class="card-meta"><span>⏱ 45 min</span> <strong>R$ 60</strong></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Horários -->
+    <section class="section section-alt" id="horarios" aria-labelledby="horarios-titulo">
+      <div class="container">
+        <p class="eyebrow">Horários</p>
+        <h2 id="horarios-titulo">Quando abrimos <span class="muted">(exemplo)</span></h2>
+
+        <div class="hours-wrap">
+          <table class="hours">
+            <caption class="sr-only">Horários de funcionamento fictícios, de segunda a domingo</caption>
+            <thead>
+              <tr><th scope="col">Dia</th><th scope="col">Horário</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Segunda a sexta</th><td>09:00 – 20:00</td></tr>
+              <tr><th scope="row">Sábado</th><td>08:00 – 18:00</td></tr>
+              <tr><th scope="row">Domingo</th><td>Fechado</td></tr>
+            </tbody>
+          </table>
+
+          <div class="hours-note">
+            <h3>📍 Endereço de exemplo</h3>
+            <p>Rua Exemplo, 000 — Bairro Fictício<br>Cidade Exemplo — UF</p>
+            <p class="muted">Endereço inventado só para demonstrar o layout. Um cliente real colocaria o endereço verdadeiro e um mapa aqui.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipe -->
+    <section class="section" id="equipe" aria-labelledby="equipe-titulo">
+      <div class="container">
+        <p class="eyebrow">Equipe</p>
+        <h2 id="equipe-titulo">Quem corta <span class="muted">(personagens fictícios)</span></h2>
+
+        <ul class="cards cards-team">
+          <li class="card team-card">
+            <span class="avatar" aria-hidden="true">AE</span>
+            <h3>Alex Exemplo</h3>
+            <p class="team-role">Barbeiro sênior fictício</p>
+            <p>Especialista em degradê e barba desenhada.</p>
+          </li>
+          <li class="card team-card">
+            <span class="avatar" aria-hidden="true">BE</span>
+            <h3>Bruno Exemplo</h3>
+            <p class="team-role">Barbeiro fictício</p>
+            <p>Clássicos na tesoura e corte infantil.</p>
+          </li>
+          <li class="card team-card">
+            <span class="avatar" aria-hidden="true">CE</span>
+            <h3>Caio Exemplo</h3>
+            <p class="team-role">Barbeiro fictício</p>
+            <p>Pigmentação, freestyle e finalização.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Agendamento -->
+    <section class="section section-alt" id="agendamento" aria-labelledby="agendamento-titulo">
+      <div class="container">
+        <p class="eyebrow">Agendamento</p>
+        <h2 id="agendamento-titulo">Monte seu pedido de horário</h2>
+        <p class="section-intro">
+          Formulário demonstrativo: ao enviar, ele monta uma mensagem pronta para o WhatsApp.
+          Nada é enviado de verdade — o número usado é um placeholder.
+        </p>
+
+        <form id="form-agendamento" class="booking-form" novalidate>
+          <div class="field">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required
+                   placeholder="Ex.: Cliente Exemplo" aria-describedby="erro-nome">
+            <p class="field-error" id="erro-nome" hidden>Informe seu nome.</p>
+          </div>
+
+          <div class="field">
+            <label for="servico">Serviço</label>
+            <select id="servico" name="servico" required aria-describedby="erro-servico">
+              <option value="">Selecione…</option>
+              <option value="Corte clássico (R$ 45)">Corte clássico — R$ 45</option>
+              <option value="Degradê / fade (R$ 55)">Degradê / fade — R$ 55</option>
+              <option value="Barba com navalha (R$ 40)">Barba com navalha — R$ 40</option>
+              <option value="Combo corte + barba (R$ 80)">Combo corte + barba — R$ 80</option>
+              <option value="Corte infantil (R$ 35)">Corte infantil — R$ 35</option>
+              <option value="Pigmentação (R$ 60)">Pigmentação — R$ 60</option>
+            </select>
+            <p class="field-error" id="erro-servico" hidden>Escolha um serviço.</p>
+          </div>
+
+          <div class="field">
+            <label for="barbeiro">Barbeiro (opcional)</label>
+            <select id="barbeiro" name="barbeiro">
+              <option value="Sem preferência">Sem preferência</option>
+              <option value="Alex Exemplo">Alex Exemplo</option>
+              <option value="Bruno Exemplo">Bruno Exemplo</option>
+              <option value="Caio Exemplo">Caio Exemplo</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="data">Data</label>
+              <input id="data" name="data" type="date" required aria-describedby="erro-data">
+              <p class="field-error" id="erro-data" hidden>Escolha uma data a partir de hoje.</p>
+            </div>
+            <div class="field">
+              <label for="hora">Horário</label>
+              <select id="hora" name="hora" required aria-describedby="erro-hora">
+                <option value="">Selecione…</option>
+                <option>09:00</option><option>10:00</option><option>11:00</option>
+                <option>13:00</option><option>14:00</option><option>15:00</option>
+                <option>16:00</option><option>17:00</option><option>18:00</option>
+                <option>19:00</option>
+              </select>
+              <p class="field-error" id="erro-hora" hidden>Escolha um horário.</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="obs">Observações (opcional)</label>
+            <textarea id="obs" name="obs" rows="3" maxlength="300"
+                      placeholder="Ex.: quero manter o comprimento do topo"></textarea>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">
+            Montar mensagem de agendamento
+          </button>
+
+          <div id="resultado" class="booking-result" hidden>
+            <h3>Mensagem pronta ✅</h3>
+            <pre id="mensagem-preview" tabindex="0" aria-label="Pré-visualização da mensagem montada"></pre>
+            <a id="link-whatsapp" class="btn btn-whatsapp btn-block" href="#" target="_blank" rel="noopener noreferrer">
+              Enviar pelo WhatsApp (número placeholder)
+            </a>
+            <p class="muted small">
+              O botão aponta para o número fictício 5500000000000. Um cliente real trocaria
+              pelo número verdadeiro da barbearia.
+            </p>
+          </div>
+
+          <p class="sr-only" id="status-form" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Navalha &amp; Estilo</strong> — barbearia fictícia criada como projeto demonstrativo de portfólio.</p>
+      <p class="muted small">Nenhum dado real é coletado. Sem rastreadores, sem dependências externas.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float"
+     href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20(site%20demonstrativo)."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Falar no WhatsApp (número placeholder de demonstração)">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.6 29l7.3-1.9c1.3.6 2.7.9 4.1.9 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.4 0-2.8-.4-4-1.1l-.3-.2-3 .8.8-2.9-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3 0-4.4 3.6-8 8-8s8 3.6 8 8-3.7 7.9-8.1 7.9zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-2.3-1.1-3.8-2.5-4.7-4.1-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5c0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.2.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+</body>
+</html>
